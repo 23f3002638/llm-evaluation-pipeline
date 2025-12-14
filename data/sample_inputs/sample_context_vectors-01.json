@@ -1,0 +1,33 @@
+﻿{
+  "status": "success",
+  "status_code": 200,
+  "message": "Context vectors retrieved successfully",
+  "data": {
+    "vector_data": [
+      {
+        "id": 1,
+        "source_url": "https://example.com/renewable-energy",
+        "text": "Renewable energy is energy that is collected from renewable resources, which are naturally replenished on a human timescale. These include solar, wind, geothermal, hydroelectric, and biomass energy.",
+        "tokens": 45,
+        "created_at": "2025-12-10T10:00:00Z",
+        "score": 0.92
+      },
+      {
+        "id": 2,
+        "source_url": "https://example.com/climate-benefits",
+        "text": "Solar and wind power significantly reduce carbon emissions compared to fossil fuels. Studies show a 90% reduction in CO2 emissions when switching to renewable sources.",
+        "tokens": 38,
+        "created_at": "2025-12-10T11:00:00Z",
+        "score": 0.88
+      },
+      {
+        "id": 3,
+        "source_url": "https://example.com/energy-economics",
+        "text": "The cost of renewable energy has dropped dramatically. Solar panel costs have decreased by 89% in the last decade, making renewables the cheapest source of electricity in many regions.",
+        "tokens": 42,
+        "created_at": "2025-12-10T12:00:00Z",
+        "score": 0.85
+      }
+    ]
+  }
+}
