@@ -1,0 +1,45 @@
+{
+  "chat_id": 1,
+  "evaluation_id": "fbb6eb27-7b84-46e9-9f67-3f2a17d29a44",
+  "timestamp": "2025-12-14T18:15:30.171582",
+  "ai_response": "Renewable energy sources like solar and wind offer multiple benefits. They reduce greenhouse gas emissions, lower electricity costs over time, and provide energy independence. Unlike fossil fuels, renewables are sustainable and don't deplete natural resources. They also create jobs in the green energy sector.",
+  "context_vectors": [
+    "1",
+    "2",
+    "3"
+  ],
+  "relevance": {
+    "keyword_overlap": 75.0,
+    "semantic_similarity": 34.93,
+    "topic_coverage": 42.86,
+    "completeness": 94.05,
+    "overall_score": 56.75,
+    "reasoning": "Low semantic similarity to query"
+  },
+  "hallucination": {
+    "factual_accuracy": 33.33,
+    "claim_support": 3.29,
+    "citation_coverage": 0.0,
+    "overall_score": 17.65,
+    "hallucinated_claims": [
+      "They reduce greenhouse gas emissions, lower electricity costs over time, and provide energy independence",
+      "Unlike fossil fuels, renewables are sustainable and don't deplete natural resources"
+    ],
+    "reasoning": "Only 1/3 claims verified, significant hallucinations detected"
+  },
+  "latency_cost": {
+    "response_time_ms": 0.0,
+    "input_tokens": 10,
+    "output_tokens": 77,
+    "total_tokens": 87,
+    "estimated_cost_usd": 0.00492,
+    "cost_per_token": 5.655e-05,
+    "efficiency_score": 80.32
+  },
+  "overall_score": 45.82,
+  "status": "fail",
+  "recommendations": [
+    "Improve response relevance to user query",
+    "Verify claims against context documents"
+  ]
+}
